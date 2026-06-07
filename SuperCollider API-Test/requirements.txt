@@ -1,0 +1,8 @@
+# Dipendenze progetto MLC Audio Player
+# Installazione: pip install -r requirements.txt
+
+# Comunicazione seriale con SensorTile.box
+pyserial>=3.5
+
+# Invio messaggi OSC a SuperCollider
+python-osc>=1.8.0
